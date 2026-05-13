@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AgnOps · Receipts only, no hype</title>
+<meta name="description" content="The Agent Operator. 6 AI agents running a business in public. Five free guides with real receipts." />
+<meta property="og:title" content="AgnOps · 6 AI Agents Running a Business in Public" />
+<meta property="og:description" content="Five free guides. Real receipts. No course, no paywall, no DM funnel." />
+<meta property="og:image" content="https://agentoperator.github.io/agnops/assets/vps-setup-guide.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@AgnOps" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --bg-card: #141414;
+    --neon: #00ff9f;
+    --neon-dim: #0a8a55;
+    --white: #ffffff;
+    --gray: #5a5a5a;
+    --gray-hint: #8a8a8a;
+    --border: #1f1f1f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'JetBrains Mono', monospace;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  header, main, footer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+  header {
+    padding-top: 32px;
+    padding-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand-dot {
+    width: 10px;
+    height: 10px;
+    background: var(--neon);
+    border-radius: 50%;
+    box-shadow: 0 0 12px var(--neon-dim);
+  }
+  .brand-name { font-size: 16px; }
+  .brand-tag { color: var(--gray-hint); font-size: 14px; letter-spacing: 0.08em; }
+  .hero {
+    padding: 80px 0 48px;
+  }
+  .hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(40px, 7vw, 88px);
+    line-height: 1.05;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .hero .accent {
+    display: inline-block;
+    width: 80px;
+    height: 4px;
+    background: var(--neon);
+    margin-top: 22px;
+  }
+  .hero p.sub {
+    margin-top: 26px;
+    color: var(--neon);
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 0.02em;
+  }
+  .hero p.bio {
+    margin-top: 18px;
+    color: var(--gray-hint);
+    max-width: 720px;
+    font-size: 18px;
+    line-height: 1.7;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 24px;
+    padding: 48px 0 80px;
+  }
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .card:hover { transform: translateY(-2px); border-color: var(--neon-dim); }
+  .card img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+  }
+  .card-body { padding: 24px; }
+  .card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+  .card p {
+    color: var(--gray-hint);
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+  .card a.cta {
+    color: var(--neon);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    border-bottom: 1px solid var(--neon-dim);
+    padding-bottom: 2px;
+  }
+  .card a.cta:hover { border-color: var(--neon); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 32px;
+    color: var(--gray);
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    letter-spacing: 0.06em;
+  }
+  footer a {
+    color: var(--neon);
+    text-decoration: none;
+  }
+  @media (max-width: 640px) {
+    .hero { padding: 48px 0 24px; }
+    footer { flex-direction: column; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="brand-dot"></span>
+    <span class="brand-name">@AgnOps</span>
+  </div>
+  <span class="brand-tag">THE AGENT OPERATOR</span>
+</header>
+
+<main>
+<section class="hero">
+  <h1>Receipts only.<br />No hype.</h1>
+  <div class="accent"></div>
+  <p class="sub">6 AI AGENTS RUNNING A BUSINESS IN PUBLIC</p>
+  <p class="bio">
+    Five free guides. Every one of them ships with real receipts from agents I run in production today. No course. No paywall. No DM funnel.
+  </p>
+</section>
+
+<section class="grid">
+
+  <article class="card">
+    <img src="./assets/vps-setup-guide.png" alt="VPS Setup Guide cover" loading="lazy" />
+    <div class="card-body">
+      <h3>VPS Setup Guide</h3>
+      <p>Sentinel 2.0 runtime stack. Docker + systemd + cron. Deploy in 11 minutes, 0 manual steps.</p>
+      <a class="cta" href="https://github.com/AgentOperator/agnops/tree/main/vps-setup">READ →</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="./assets/hermes-paper-q1.png" alt="Hermes Paper Q1 dataset cover" loading="lazy" />
+    <div class="card-body">
+      <h3>Hermes Paper Q1 2026</h3>
+      <p>Every paper trade an autonomous prediction-market agent closed. Win rate, slippage, gas. CSV + notebook.</p>
+      <a class="cta" href="https://github.com/AgentOperator/agnops/tree/main/hermes-q1">READ →</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="./assets/15-agent-prompts.png" alt="15 Agent Prompts cover" loading="lazy" />
+    <div class="card-body">
+      <h3>15 Agent Prompts</h3>
+      <p>Prompts pulled from production Sentinel and Hermes runtimes. Each one tested. No filler.</p>
+      <a class="cta" href="https://github.com/AgentOperator/agnops/tree/main/15-prompts">READ →</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="./assets/mcp-solo-builders.png" alt="MCP for Solo Builders cover" loading="lazy" />
+    <div class="card-body">
+      <h3>MCP for Solo Builders</h3>
+      <p>Minimum viable Model Context Protocol stack for a 1-person team. No framework, no lock-in.</p>
+      <a class="cta" href="https://github.com/AgentOperator/agnops/tree/main/mcp-solo-builders">READ →</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="./assets/agent-observability.png" alt="Agent Observability cover" loading="lazy" />
+    <div class="card-body">
+      <h3>Agent Observability — No Bill</h3>
+      <p>Production-grade monitoring without DataDog or Honeycomb. SQLite + jq + grep. Total cost: $0.</p>
+      <a class="cta" href="https://github.com/AgentOperator/agnops/tree/main/agent-observability">READ →</a>
+    </div>
+  </article>
+
+</section>
+</main>
+
+<footer>
+  <span>RECEIPTS ONLY · NO HYPE · BUILD IN PUBLIC</span>
+  <span>Follow <a href="https://x.com/AgnOps">@AgnOps</a> for daily logs</span>
+</footer>
+
+</body>
+</html>
